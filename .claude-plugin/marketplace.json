@@ -1,0 +1,7 @@
+{
+  "name": "gvonce-skills",
+  "owner": { "name": "GvONCE" },
+  "plugins": [
+    { "name": "markitdown", "source": "./", "description": "Convert documents to Markdown with MarkItDown" }
+  ]
+}
